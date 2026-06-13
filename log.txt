@@ -1,0 +1,48 @@
+apakah bisa membuat aplikasi ini menggunakan android studi versi flamingo?
+Rubrik Kriteria Aplikasi
+Aplikasi final Anda wajib mencakup penggabungan dari 8 Modul inti yang telah dipelajari:
+
+Navigasi Utama (Fragment)DONE
+Menggunakan BottomNavigationView dan Jetpack Navigation untuk struktur menu utama.
+
+Penyimpanan Teks (Preferences)DONE PAKAI NAMA
+Menyimpan nama User/NIK dan membuat atau mendaftar akun untuk auto login
+
+Penyimpanan Tabel (DB)DONE 
+Menyimpan riwayat data laporan (SQLite Murni atau Room Database).
+
+Peta Cerdas (LBS)DONE UNTUK OSM TINGGAL GANTI JADI PAKE GOOGLE MAPS
+Menggunakan Open Street Map(OSM) dan melacak koordinat GPS.
+
+Daftar Data (RecyclerView)DONE
+Menampilkan list data dari database ke layar.
+
+Kirim Data / Intent DONE
+Navigasi dari list ke layar Detail (Parcelable).
+
+Akses Perangkat Keras DONE
+Runtime permission dan membuka Kamera.
+
+3 Pilar Belakang Layar DONE
+Adanya Service, Broadcast, dan Munculnya Push Notification.
+
+Aplikasi "LaporWarga" (Smart City)DONE
+Mari jadikan kota ini lebih baik! Buatlah sebuah aplikasi tempat warga bisa melaporkan kerusakan fasilitas umum (jalan berlubang, lampu jalan mati, tumpukan sampah) secara real-time.
+
+Alur Penggunaan & Target Komponen teknis:
+1. Login Sesi (SharedPreferences)DONE
+Aplikasi menyimpan nama pengguna agar saat ditutup dan dibuka lagi, otomatis melompat masuk ke Dashboard (tanpa login ulang).
+2. Dashboard & Maps (Fragment + LBS)DONE
+Menggunakan Bottom Navigation. Di tab Beranda, tampilkan Open street map (OSM) yang otomatis menyorot posisi koordinat GPS user saat ini.
+3. Ambil Foto & Simpan (Intent Camera + DB)DONE
+Di form lapor, user wajib menjepret foto via Kamera. Data lengkap (Koordinat, Jalan, Kategori, Keterangan, URI Foto) disimpan ke Database Lokal (Room/SQLite).
+4. Proses Upload (Service + Notification)DONE
+Saat tombol kirim ditekan, Background Service menunda proses selama 3 detik (pura-pura upload). Setelahnya, tembakkan Push Notification "Laporan Diterima!".
+5. Daftar Laporan (RecyclerView)DONE
+Semua laporan yang tersimpan di database ditampilkan secara rapi di Tab Riwayat menggunakan kerangka RecyclerView.
+6. Lihat Detail (Intent + Parcelable)DONE
+Klik salah satu laporan di Riwayat untuk membuka Layar Detail (Activity Baru). Seluruh data laporan dibawa utuh dari Fragment menggunakan Parcelable.
+7. Pemantau Koneksi (Broadcast Receiver)DONE
+Aplikasi terus memantau status jaringan. Jika WiFi/Data tiba-tiba mati saat sedang dipakai, munculkan peringatan "Jaringan Terputus!" lalu fungsi pada button aplikasi tidak bisa di gunakan ketika user memaksa menggunakan aplikasi muncul notifikasi "kamu harus terhubung internet" jika sudah maka aplikasi bisa digunakan kembali.
+
+lalu berikan langkah langkah nya secara detail dan perlu file berapa file agar sistemnya berjalan jika harus membuat file kamu harus memberikan langkahnya detail contoh, klik kanan folder com.laporwarga.smartcity -> new -> resource file dll
